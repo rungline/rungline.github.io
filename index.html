@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rungline</title>
+<meta name="claude:search" content="Marketing website for Rungline, a mobile app for learning electrical ladder diagrams and motor control circuits. Visitors try a live start/stop motor control demo, read about features and pricing, and find support and privacy policy pages. Styled like an industrial control panel in blue, black and red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a5a5a,#a8a8a8);--org:#e0241b;--blue:#1747c9;--blue2:light-dark(#1747c9,#5b86ff);--orgink:#ffffff;--panel:light-dark(#f3f3f1,#1c1c1c);--line:light-dark(#d9d9d6,#333);--hot:#e5251b;--run:#17a34a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800}h2{font-size:clamp(32px,4.4vw,48px);font-weight:700}h3{font-size:24px;font-weight:700}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button{font:600 16px Barlow,sans-serif;min-height:44px;border-radius:8px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:#141414;color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 26px "Barlow Condensed",sans-serif;text-decoration:none}
+nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;opacity:.85;padding:8px 0}nav .links a:hover,nav .links a[aria-current]{opacity:1;color:var(--org)}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#e0241b"/><path d="M8 5v20M22 5v20M8 10h14M8 15h14M8 20h14" stroke="#fff" stroke-width="2.6"/></svg>Rungline</a>
+  <div class="links"><a href="#home">App</a><a href="#features" data-home>Features</a><a href="#pricing" data-home>Pricing</a><a href="#support">Support</a><a href="#privacy">Privacy</a></div>
+</div></nav>
+
+<main id="page-home">
+
+<style>
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-block:56px}
+.hero p.lede{font-size:19px;max-width:30em}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.badge{display:flex;flex-direction:column;justify-content:center;background:#0e0e10;border:2px solid #0e0e10;color:#fff;border-radius:10px;padding:8px 18px;min-height:52px;text-decoration:none;line-height:1.15}
+.badge:hover{border-color:var(--org)}.badge small{font-size:13px;opacity:.75}.badge b{font-size:19px}
+.soon{font-size:14px;margin-top:10px}
+.demo{background:var(--bg);color:var(--ink);border-radius:14px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.demo svg{width:100%;height:auto;display:block}
+.ctrls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ctrls button{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 16px;touch-action:none;user-select:none}
+.ctrls .start{background:var(--run);border-color:var(--run);color:#fff}
+.ctrls .stop{background:var(--hot);border-color:var(--hot);color:#fff}
+.ctrls button[aria-pressed=true]{transform:translateY(2px);filter:brightness(.85)}
+.why{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:16px;min-height:5.2em}
+.why b{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+.legend{font-size:13px;color:var(--soft);margin-top:8px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:36px}}
+</style>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Read, build and troubleshoot ladder diagrams</h1>
+    <p class="lede">Rungline teaches the motor control circuits from your electrical program. Learn the symbols, wire up rungs, and watch the circuit run so you can see why a coil picks up or drops out.</p>
+    <div class="badges">
+      <a class="badge" href="#pricing"><small>Download on the</small><b>App Store</b></a>
+      <a class="badge" href="#pricing"><small>Get it on</small><b>Google Play</b></a>
+    </div>
+    <p class="soon">Store listings go live at launch.</p>
+  </div>
+  <div class="demo" aria-label="Interactive start/stop motor control demo">
+    <svg id="ladder" viewBox="0 0 720 330" role="img" aria-label="Three-wire start stop circuit with seal-in contact, overload, and pilot lamps"></svg>
+    <div class="ctrls">
+      <button class="start" id="bStart" aria-pressed="false">Hold START</button>
+      <button class="stop" id="bStop" aria-pressed="false">Hold STOP</button>
+      <button id="bOL">Trip overload</button>
+    </div>
+    <div class="why" id="why" aria-live="polite"></div>
+    <div class="legend">Red wire: current flowing. Dashed: voltage present, no current. Try the demo in the browser, then the full simulator is in the app.</div>
+  </div>
+</div></section>
+
+<style>
+.feat{padding-block:64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:28px}
+.card h3{display:flex;align-items:center;gap:10px}
+.card svg{flex:none}
+.card p{margin:0;color:var(--soft)}
+</style>
+<section class="feat" id="features"><div class="wrap">
+  <h2>Everything from the course, in your pocket</h2>
+  <p style="max-width:42em;color:var(--soft)">Built by an electrical technician student around the symbols and theory taught in AC motors and motor control.</p>
+  <div class="grid" id="featGrid"></div>
+</div></section>
+
+<style>
+.price{background:#0e0e10;color:#fff;padding-block:64px}
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.tier{border:2px solid #333;border-radius:14px;padding:24px}
+.tier.pro{border-color:var(--org)}
+.tier h3{font-size:30px}.tier .amt{font:800 44px "Barlow Condensed",sans-serif;color:var(--org)}
+.tier ul{padding-left:20px;margin:12px 0 0}.tier li{margin:6px 0}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+@media(max-width:860px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="price" id="pricing"><div class="wrap">
+  <div>
+    <h2>Free to download. Unlock once.</h2>
+    <p style="opacity:.85">No subscription. Start with the free lessons, and unlock the full app with a single in-app purchase when you're ready. Your purchase restores on any device signed in to the same App Store or Google Play account.</p>
+  </div>
+  <div class="tiers">
+    <div class="tier"><h3>Free</h3><div class="amt">$0</div><ul><li>Symbol library</li><li>Starter circuits</li><li>Daily fault-finding challenge</li></ul></div>
+    <div class="tier pro"><h3>Full unlock</h3><div class="amt">One-time</div><ul><li>Every circuit and lesson</li><li>Exam-prep mode</li><li>Draw your own diagrams</li><li>Share circuits</li></ul></div>
+  </div>
+</div></section>
+
+</main>
+
+<style>
+.doc{padding-block:56px;max-width:780px}
+.doc h2{margin-top:0}.doc h3{margin-top:1.6em}
+.doc p,.doc li{color:var(--ink)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:600;cursor:pointer;min-height:28px}
+.faq details p{margin:.6em 0 0;color:var(--soft)}
+.mail{display:inline-block;background:var(--org);color:#fff;font-weight:600;padding:12px 18px;border-radius:8px;text-decoration:none;margin:6px 0}
+.meta{color:var(--soft);font-size:15px}
+</style>
+<main id="page-support" hidden><div class="wrap doc">
+  <h2>Rungline support</h2>
+  <p>Questions, bugs or a circuit you think is wrong? Email and you'll get a reply within two business days.</p>
+  <a class="mail" href="mailto:ladderlabapp@gmail.com">ladderlabapp@gmail.com</a>
+  <p class="meta">If the link doesn't open your mail app, write to ladderlabapp@gmail.com. Include your device model, OS version and app version (Settings › About in the app).</p>
+  <h3>Common questions</h3>
+  <div class="faq" id="faq"></div>
+</div></main>
+
+<main id="page-privacy" hidden><div class="wrap doc">
+  <h2>Privacy policy</h2>
+  <p class="meta">Effective December 16, 2026</p>
+  <p>Rungline is built to work without collecting your personal information. This policy covers the Rungline apps for iOS and Android and this website.</p>
+  <h3>What we collect</h3>
+  <p>Nothing that identifies you. Rungline has no accounts, no sign-in, no advertising and no third-party analytics. Your circuits, progress, streaks and settings are stored only on your device.</p>
+  <h3>Purchases</h3>
+  <p>The one-time unlock is processed by Apple (App Store) or Google (Google Play). We never see your name, card or payment details. We receive only confirmation that the purchase is valid so the app can unlock.</p>
+  <h3>Sharing circuits</h3>
+  <p>When you share a circuit, the app hands it to your device's share sheet. It goes only where you choose to send it, and we don't receive a copy.</p>
+  <h3>Children</h3>
+  <p>Rungline doesn't knowingly collect information from anyone, including children under 13.</p>
+  <h3>Support email</h3>
+  <p>If you email support, we use your address and message only to answer you, and we don't share them.</p>
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted here with a new effective date.</p>
+  <h3>Contact</h3>
+  <p>ladderlabapp@gmail.com</p>
+</div></main>
+
+<style>
+footer{background:#141414;color:#bbb;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;padding-block:28px;align-items:center}
+footer a{color:#fff;text-decoration:none}footer .sp{margin-left:auto}
+</style>
+<footer><div class="wrap">
+  <span style="font:800 20px 'Barlow Condensed',sans-serif;color:#fff">Rungline</span>
+  <a href="#support">Support</a><a href="#privacy">Privacy policy</a>
+  <span class="sp">© 2026 Rungline. For training use; always follow your local electrical code.</span>
+</div></footer>
+
+<script>
+{
+const feats=[
+ ["Symbol library","Pushbuttons, contacts, coils, timers, overloads and pilot lights, each with what it does and how it's drawn.","M4 12h5M15 12h5M9 6v12M15 6v12"],
+ ["Live simulator","Press buttons and watch current move rung by rung, with a plain explanation of why each device changed state.","M4 12h4l2-5 4 10 2-5h4"],
+ ["Draw your own","Build new ladder diagrams from the app's symbols and run them to check your logic.","M4 20l4-1 11-11-3-3L5 16z"],
+ ["Exam-prep mode","Timed question sets on symbols, sequences and circuit behaviour, built around what shows up on tests.","M6 4h12v16H6zM9 9h6M9 13h6"],
+ ["Daily fault-finding","A new broken circuit every day. Find the fault, keep your streak going.","M12 3l9 16H3zM12 10v4M12 17v.5"],
+ ["Share circuits","Send a circuit to a classmate or instructor straight from the app.","M16 6l-8 6 8 6M18 6a2 2 0 1 0 0 .1M18 18a2 2 0 1 0 0 .1"]
+];
+document.getElementById('featGrid').innerHTML=feats.map(([t,d,p])=>`<div class="card"><h3><svg width="30" height="30" viewBox="0 0 24 24" fill="none" style="stroke:var(--blue2)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>${t}</h3><p>${d}</p></div>`).join('');
+
+const faqs=[
+ ["How do I restore my unlock on a new phone?","Open Settings in the app and tap Restore purchase. Use the same Apple ID or Google account you bought it with."],
+ ["Does the unlock carry between iPhone and Android?","No. Apple and Google handle purchases separately, so an unlock on one platform doesn't transfer to the other."],
+ ["Can I get a refund?","Refunds are handled by the store. On iPhone use reportaproblem.apple.com; on Android, request one from your Google Play order history."],
+ ["Are the circuits code-compliant designs?","They're teaching circuits that match standard motor control theory. Always follow your instructor, the manufacturer's diagrams and your local electrical code on real equipment."],
+ ["Is my data collected?","No. Circuits and progress stay on your device. See the privacy policy."]
+];
+document.getElementById('faq').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* router */
+const pages={home:'page-home',support:'page-support',privacy:'page-privacy'};
+function route(){
+  const h=location.hash.slice(1)||'home';
+  const page=pages[h]?h:'home';
+  for(const k in pages)document.getElementById(pages[k]).hidden=k!==page;
+  document.querySelectorAll('nav .links a').forEach(a=>{const t=a.getAttribute('href').slice(1);a.toggleAttribute('aria-current',t===h||(h==='home'&&t==='home'))});
+  if(pages[h])scrollTo(0,0);else document.getElementById(h)?.scrollIntoView();
+}
+addEventListener('hashchange',route);route();
+
+/* ladder demo */
+const S={start:false,stop:false,ol:false,M:false};
+const svg=document.getElementById('ladder');
+const HOT='#e5251b';
+function solve(){
+  for(let i=0;i<3;i++)S.M=!S.stop&&(S.start||S.M)&&!S.ol;
+}
+function wire(x1,y1,x2,y2,st){
+  const c=st==='flow'?HOT:st==='volt'?HOT:'currentColor';
+  return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${st==='flow'?4:2.5}" ${st==='volt'?'stroke-dasharray="7 6"':''} opacity="${st?1:.55}"/>`;
+}
+function contact(x,y,nc,closed,label){
+  let s=`<line x1="${x}" y1="${y-16}" x2="${x}" y2="${y+16}" stroke="currentColor" stroke-width="3"/><line x1="${x+28}" y1="${y-16}" x2="${x+28}" y2="${y+16}" stroke="currentColor" stroke-width="3"/>`;
+  if(nc)s+=`<line x1="${x-6}" y1="${y+18}" x2="${x+34}" y2="${y-18}" stroke="currentColor" stroke-width="2.5"/>`;
+  if(closed)s+=`<line x1="${x}" y1="${y}" x2="${x+28}" y2="${y}" stroke="${HOT}" stroke-width="4"/>`;
+  return s+`<text x="${x+14}" y="${y-24}" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">${label}</text>`;
+}
+function pb(x,y,nc,pressed,label){
+  // pushbutton: two terminals, moving bar
+  const closed=nc?!pressed:pressed;
+  const by=closed?y:(nc?y+14:y-14);
+  let s=`<circle cx="${x}" cy="${y}" r="4" fill="currentColor"/><circle cx="${x+40}" cy="${y}" r="4" fill="currentColor"/>`;
+  s+=`<line x1="${x-4}" y1="${by}" x2="${x+44}" y2="${by}" stroke="${closed?HOT:'currentColor'}" stroke-width="3.5"/>`;
+  s+=`<line x1="${x+20}" y1="${by}" x2="${x+20}" y2="${by-18}" stroke="currentColor" stroke-width="2.5"/><line x1="${x+12}" y1="${by-18}" x2="${x+28}" y2="${by-18}" stroke="currentColor" stroke-width="3"/>`;
+  return s+`<text x="${x+20}" y="${y+34}" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">${label}</text>`;
+}
+function coil(x,y,on,label){
+  return `<circle cx="${x}" cy="${y}" r="22" fill="${on?HOT:'none'}" stroke="currentColor" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="18" font-weight="800" fill="${on?'#fff':'currentColor'}">${label}</text>`;
+}
+function lamp(x,y,on,col,label){
+  return `<circle cx="${x}" cy="${y}" r="20" fill="${on?col:'none'}" stroke="currentColor" stroke-width="3"/><path d="M${x-14} ${y-14}L${x+14} ${y+14}M${x+14} ${y-14}L${x-14} ${y+14}" stroke="${on?'#fff':'currentColor'}" stroke-width="2"/><text x="${x+34}" y="${y+6}" font-size="15" font-weight="700" fill="currentColor">${label}</text>`;
+}
+function draw(){
+  solve();
+  const M=S.M, stopC=!S.stop, A=stopC, B=A&&(S.start||M), olC=!S.ol;
+  const f=on=>on?'flow':'';
+  const v=(live,flow)=>flow?'flow':live?'volt':'';
+  let g='';
+  // rails
+  g+=`<line x1="30" y1="20" x2="30" y2="310" stroke="${HOT}" stroke-width="5"/><line x1="690" y1="20" x2="690" y2="310" stroke="currentColor" stroke-width="5"/>`;
+  g+=`<text x="30" y="14" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">L1</text><text x="690" y="14" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">L2</text>`;
+  const y1=70,y2=145,y3=215,y4=285;
+  // rung 1
+  g+=wire(30,y1,90,y1,v(true,M));
+  g+=pb(90,y1,true,S.stop,'STOP');
+  g+=wire(130,y1,200,y1,v(A,M));
+  g+=wire(200,y1,200,y2,v(A,M));
+  g+=wire(200,y1,250,y1,v(A,M&&S.start));
+  g+=pb(250,y1,false,S.start,'START');
+  g+=wire(290,y1,360,y1,v(A&&S.start,M&&S.start));
+  g+=wire(200,y2,248,y2,v(A,M));
+  g+=contact(248,y2,false,M,'M');
+  g+=wire(276,y2,360,y2,v(A&&M,M));
+  g+=wire(360,y2,360,y1,v(B,M));
+  g+=wire(360,y1,428,y1,v(B,M));
+  g+=coil(450,y1,M,'M');
+  g+=wire(472,y1,560,y1,f(M));
+  g+=contact(560,y1,true,olC,'OL');
+  g+=wire(588,y1,690,y1,f(M));
+  // rung 2: run lamp
+  g+=wire(30,y3,248,y3,v(true,M));
+  g+=contact(248,y3,false,M,'M');
+  g+=wire(276,y3,430,y3,f(M));
+  g+=lamp(450,y3,M,'#17a34a','RUN');
+  g+=wire(470,y3,690,y3,f(M));
+  // rung 3: stopped lamp
+  g+=wire(30,y4,248,y4,v(true,!M));
+  g+=contact(248,y4,true,!M,'M');
+  g+=wire(276,y4,430,y4,f(!M));
+  g+=lamp(450,y4,!M,'#e5251b','STOPPED');
+  g+=wire(470,y4,690,y4,f(!M));
+  svg.innerHTML=g;
+  document.getElementById('bOL').textContent=S.ol?'Reset overload':'Trip overload';
+  document.getElementById('why').innerHTML=explain();
+}
+function explain(){
+  if(S.ol)return '<b>Overload tripped.</b> The normally closed OL contact opened, breaking the coil circuit. M drops out, the seal-in contact opens, and the motor stays off until the overload is reset and START is pressed again.';
+  if(S.stop&&S.start)return '<b>STOP wins.</b> STOP is wired in series ahead of everything, so pressing it opens the circuit no matter what START is doing.';
+  if(S.stop)return '<b>STOP pressed.</b> The normally closed STOP button opens, M de-energizes, and the seal-in contact opens. Releasing STOP won\'t restart the motor: the circuit has no path until START is pressed.';
+  if(S.start&&S.M)return '<b>START held.</b> Current flows through START to coil M. M picks up, and its normally open auxiliary contact closes in parallel with START. Now let go.';
+  if(S.M)return '<b>Sealed in.</b> START is released, but current now flows through M\'s own auxiliary contact. That\'s the holding (seal-in) circuit. The RUN lamp is on through a second M contact.';
+  return '<b>Motor stopped.</b> START is a normally open pushbutton, so no current reaches coil M. The STOPPED lamp is lit through M\'s normally closed contact. Hold START.';
+}
+function hold(id,key){
+  const b=document.getElementById(id);
+  const on=e=>{e.preventDefault();S[key]=true;b.setAttribute('aria-pressed','true');draw()};
+  const off=()=>{if(!S[key])return;S[key]=false;b.setAttribute('aria-pressed','false');draw()};
+  b.addEventListener('pointerdown',on);
+  ['pointerup','pointerleave','pointercancel'].forEach(x=>b.addEventListener(x,off));
+  b.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat)on(e)});
+  b.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')off()});
+}
+hold('bStart','start');hold('bStop','stop');
+document.getElementById('bOL').addEventListener('click',()=>{S.ol=!S.ol;draw()});
+draw();
+}
+</script>
+</body>
