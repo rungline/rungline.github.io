@@ -93,6 +93,29 @@ nav .links a{text-decoration:none;opacity:.85;padding:8px 0}nav .links a:hover,n
 </div></section>
 
 <style>
+.shots{background:var(--panel);padding-block:64px}
+.shotrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:24px}
+.shot h3{margin:16px 0 4px}.shot p{margin:0;color:var(--soft)}
+@media(max-width:860px){
+.shots{padding-block:48px}
+.shotrow{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66vw,260px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:4px 20px 12px;scroll-padding-inline:20px}
+.shot{scroll-snap-align:start}
+}
+.shotrow:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+</style>
+<section class="shots" id="screenshots"><div class="wrap">
+  <h2>See it on iPhone</h2>
+  <div class="shotrow" role="group" aria-label="Rungline app screenshots" tabindex="0">
+    <figure class="shot"><img src="/screenshots/simulator.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Rungline simulator running a forward/reverse circuit, with the motor turning forward at 1750 RPM and E-STOP, STOP, FWD and REV buttons below the diagram"><figcaption><h3>Run the circuit</h3><p>Hold the buttons and watch power flow to the motor.</p></figcaption></figure>
+    <figure class="shot"><img src="/screenshots/editor.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Rungline editor showing a forward/reverse ladder diagram above a palette of pushbutton symbols"><figcaption><h3>Draw your own</h3><p>Add symbols to the rungs, then press play to test it.</p></figcaption></figure>
+    <figure class="shot"><img src="/screenshots/symbols.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Rungline symbol library listing pushbuttons and switches, including START, STOP, E-STOP and toggle switches"><figcaption><h3>Learn the symbols</h3><p>Tap a symbol to operate it and see what it does.</p></figcaption></figure>
+    <figure class="shot"><img src="/screenshots/quiz.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Rungline quiz showing a two-wire control question answered correctly, with a score of 100%"><figcaption><h3>Test yourself</h3><p>Practice questions with the answer explained.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<style>
 .feat{padding-block:64px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:28px}
 .card h3{display:flex;align-items:center;gap:10px}
