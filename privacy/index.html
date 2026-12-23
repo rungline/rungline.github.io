@@ -17,10 +17,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a5a5a,#a8a8a8);--org:#e0241b;--blue:#1747c9;--blue2:light-dark(#1747c9,#5b86ff);--orgink:#ffffff;--panel:light-dark(#f3f3f1,#1c1c1c);--line:light-dark(#d9d9d6,#333);--hot:#e5251b;--run:#17a34a}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a5a5a,#a8a8a8);--org:#e0241b;--blue:#1747c9;--blue2:light-dark(#1747c9,#5b86ff);--orgink:#ffffff;--panel:light-dark(#f3f3f1,#1c1c1c);--line:light-dark(#d9d9d6,#333);--hot:#e5251b;--run:#15803d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -40,7 +39,8 @@ nav{background:#141414;color:#fff;position:sticky;top:0;z-index:5}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font:800 26px "Barlow Condensed",sans-serif;text-decoration:none}
 nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
-nav .links a{text-decoration:none;opacity:.85;padding:8px 0}nav .links a:hover,nav .links a[aria-current]{opacity:1;color:var(--org)}
+nav .links a{text-decoration:none;opacity:.85;padding:8px 0}nav .links a:hover,nav .links a[aria-current]{opacity:1;color:#ff5a50}
+@media(max-width:480px){nav .wrap{gap:0 20px;padding-block:8px}nav .links{margin-left:0;width:100%;justify-content:space-between;gap:8px;font-size:16px}}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="/"><img src="data:image/png;base64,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" width="32" height="32" alt="" style="border-radius:7px">Rungline</a>
@@ -59,10 +59,12 @@ nav .links a{text-decoration:none;opacity:.85;padding:8px 0}nav .links a:hover,n
 </style>
 <main id="main"><div class="wrap doc">
   <h2>Privacy policy</h2>
-  <p class="meta">Effective December 22, 2026</p>
+  <p class="meta">Effective December 23, 2026</p>
   <p>Rungline is built to work without collecting your personal information. This policy covers the Rungline app for iPhone and iPad, the Android version when it is released, and this website.</p>
   <h3>What we collect</h3>
-  <p>Nothing that identifies you. Rungline has no accounts, no sign-in, no advertising and no third-party analytics. Your circuits, progress, streaks and settings are stored only on your device.</p>
+  <p>Nothing that identifies you. Rungline has no accounts, no sign-in, no advertising and no third-party analytics. Your circuits, progress, streaks and settings are stored on your device, and Rungline never sends them to us.</p>
+  <h3>Device backups</h3>
+  <p>If you back up your device, for example with iCloud, a computer or Google, the backup can include your circuits and progress. That backup is between you and the company that provides it. We can't see it.</p>
   <h3>Purchases</h3>
   <p>The one-time unlock is processed by Apple (App Store), or by Google (Google Play) once the Android version is released. We never see your name, card or payment details. We receive only confirmation that the purchase is valid so the app can unlock.</p>
   <h3>Sharing circuits</h3>
